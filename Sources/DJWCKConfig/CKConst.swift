@@ -18,6 +18,7 @@ open class CKConst{
         /// globalNotification is for all project which aiming to send a global notification to everybody
         /// no need to override
         public static var globalNotification = "GlobalNotification"
+        public static var video = "Video"
         //public static var demoSong = "DemoSong"
     }
 }
