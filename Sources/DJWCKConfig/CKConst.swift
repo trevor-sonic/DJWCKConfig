@@ -11,6 +11,8 @@ import Foundation
 /// This is creating a base NameSpace for the other variables
 open class CKConst{
     
+    public init(){}
+    
     /// Configure / override this variable once for every project
     public static var containerID:String = "iCloud.com.dejaworks.com.Project"
     
